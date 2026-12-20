@@ -4,7 +4,8 @@
 
 ### Python Telegram Bot Developer &middot; Web Developer
 
-[![Website](https://img.shields.io/badge/Website-mmdva080.github.io-2AABEE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mmdva080.github.io)
+[![Website](https://img.shields.io/badge/Website-informalel.github.io-2AABEE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://informalel.github.io)
+[![Telegram](https://img.shields.io/badge/Telegram-@informalel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/informalel)
 
 </div>
 
@@ -30,15 +31,15 @@
 
 ### Projects
 <p align="center">
-  <a href="https://mmdva080.github.io/projects/premium-post-bot/"><img src="./assets/premium-post-bot.svg" width="410" alt="Premium Post" /></a>
-  <a href="https://mmdva080.github.io/projects/vesper-shop-bot/"><img src="./assets/vesper-shop-bot.svg" width="410" alt="Vesper Shop" /></a>
-  <a href="https://mmdva080.github.io/projects/self-manager-bot/"><img src="./assets/self-manager-bot.svg" width="410" alt="Self Manager" /></a>
+  <a href="https://informalel.github.io/projects/premium-post-bot/"><img src="./assets/premium-post-bot.svg" width="410" alt="Premium Post" /></a>
+  <a href="https://informalel.github.io/projects/vesper-shop-bot/"><img src="./assets/vesper-shop-bot.svg" width="410" alt="Vesper Shop" /></a>
+  <a href="https://informalel.github.io/projects/self-manager-bot/"><img src="./assets/self-manager-bot.svg" width="410" alt="Self Manager" /></a>
 </p>
 
 ### GitHub stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mmdva080&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mmdva080&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=informalel&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=informalel&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ### Services
