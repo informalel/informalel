@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2aabee"/><stop offset="1" stop-color="#7c5cff"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#2aabee" stop-opacity=".22"/><stop offset="1" stop-color="#2aabee" stop-opacity="0"/></radialGradient></defs>
+<style>.n{font:800 21px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#e6eaf2}.t{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8d99b2}.h{font:600 12px Consolas,'Courier New',monospace;fill:#2aabee}.chip{font:600 11.5px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9d3e6}.l{font:700 10px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#3ddc84;letter-spacing:.8px}</style>
+<rect x=".5" y=".5" width="419" height="179" rx="16" fill="#0f1521" stroke="#222b3f"/>
+<rect x=".5" y=".5" width="419" height="179" rx="16" fill="url(#glow)"/>
+<rect x="28" y="26" width="52" height="52" rx="14" fill="url(#g)"/>
+<g transform="translate(40 38) scale(1.17)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></g>
+<text x="96" y="50" class="n">Self Manager</text>
+<text x="96" y="72" class="h">@slfsebot</text>
+<circle cx="352" cy="38" r="4" fill="#3ddc84"/><text x="362" y="41.5" class="l">LIVE</text>
+<text x="28" y="108" class="t">Full control of your Telegram account, automated.</text>
+<rect x="28" y="128" width="132" height="26" rx="13" fill="#1b2438" stroke="#2a3550"/><text x="94" y="145.5" text-anchor="middle" class="chip">Chat Automation</text><rect x="168.0" y="128" width="82" height="26" rx="13" fill="#1b2438" stroke="#2a3550"/><text x="209" y="145.5" text-anchor="middle" class="chip">Auto bio</text><rect x="257.6" y="128" width="103" height="26" rx="13" fill="#1b2438" stroke="#2a3550"/><text x="309" y="145.5" text-anchor="middle" class="chip">HTML backup</text>
+</svg>
