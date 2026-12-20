@@ -28,6 +28,13 @@
 ![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=python&logoColor=white)
 
+### Projects
+| Project | Description | Telegram |
+|---|---|---|
+| [**Premium Post**](https://github.com/Mmdva080/premium-post-bot) | Telegram Premium features, without Premium. | [@Uicpostbot](https://t.me/Uicpostbot) |
+| [**Vesper Shop**](https://github.com/Mmdva080/vesper-shop-bot) | Telegram Stars and Premium, delivered instantly. | [@Vespershopapp](https://t.me/Vespershopapp) |
+| [**Self Manager**](https://github.com/Mmdva080/self-manager-bot) | Full control of your Telegram account, automated. | [@slfsebot](https://t.me/slfsebot) |
+
 ### GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mmdva080&show_icons=true&theme=tokyonight&hide_border=true" />
