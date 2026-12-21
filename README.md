@@ -39,6 +39,7 @@
 ### Open source
 <p align="center">
   <a href="https://github.com/informalel/aiogram-bot-starter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=informalel&repo=aiogram-bot-starter&theme=tokyonight&hide_border=true" alt="aiogram-bot-starter" /></a>
+  <a href="https://github.com/informalel/ton-price-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=informalel&repo=ton-price-tracker&theme=tokyonight&hide_border=true" alt="ton-price-tracker" /></a>
 </p>
 
 ### GitHub stats
