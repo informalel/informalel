@@ -44,9 +44,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=informalel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=informalel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Trophies" />
-</p>
 
 ### Contribution snake
 <picture>
@@ -55,10 +52,6 @@
 </picture>
 
 ### Services
-| Service | Details |
-|---|---|
-| Telegram bot development | Shops, payments, group management, automation |
-| Web development | Landing pages and portfolio sites |
-| Telegram Premium & Stars | Fast, reliable activation |
-| Cryptocurrency | Various cryptocurrencies |
-| Subscriptions | International subscriptions with Visa cards |
+<p align="center">
+  <img src="./assets/services.svg" width="860" alt="Services: Telegram bots, web development, Telegram Premium and Stars, cryptocurrency, subscriptions with Visa cards" />
+</p>
