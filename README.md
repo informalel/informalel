@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Mmd
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=800&color=2AABEE&center=true&vCenter=true&width=620&height=60&lines=Hi%2C+I'm+Mmd;Python+Telegram+Bot+Developer;Web+Developer;Fast%2C+secure%2C+reliable+bots" alt="Typing SVG" />
 
-### Python Telegram Bot Developer &middot; Web Developer
+![Profile views](https://komarev.com/ghpvc/?username=informalel&color=2aabee&style=flat-square&label=Profile+views)
 
 [![Website](https://img.shields.io/badge/Website-informalel.github.io-2AABEE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://informalel.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-@informalel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/informalel)
@@ -41,6 +41,18 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=informalel&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=informalel&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=informalel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=informalel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Trophies" />
+</p>
+
+### Contribution snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/informalel/informalel/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/informalel/informalel/output/github-snake.svg" />
+</picture>
 
 ### Services
 | Service | Details |
