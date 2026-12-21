@@ -44,7 +44,7 @@
 ### GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=informalel&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=informalel&cache_seconds=21600&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=informalel&cache_seconds=21600&exclude_repo=premium-post-bot,vesper-shop-bot,self-manager-bot&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=informalel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
