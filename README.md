@@ -36,6 +36,11 @@
   <a href="https://informalel.github.io/projects/self-manager-bot/"><img src="./assets/self-manager-bot.svg" width="410" alt="Self Manager" /></a>
 </p>
 
+### Open source
+<p align="center">
+  <a href="https://github.com/informalel/aiogram-bot-starter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=informalel&repo=aiogram-bot-starter&theme=tokyonight&hide_border=true" alt="aiogram-bot-starter" /></a>
+</p>
+
 ### GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=informalel&show_icons=true&theme=tokyonight&hide_border=true" />
