@@ -51,10 +51,10 @@
   <img src="https://streak-stats.demolab.com?user=informalel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-### Contribution snake
+### Contribution Pac-Man
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/informalel/informalel/output/github-snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/informalel/informalel/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/informalel/informalel/output/pacman-contribution-graph-dark.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/informalel/informalel/output/pacman-contribution-graph.svg" />
 </picture>
 
 ### Services
