@@ -42,6 +42,19 @@
   <a href="https://github.com/informalel/ton-price-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=informalel&repo=ton-price-tracker&theme=tokyonight&hide_border=true" alt="ton-price-tracker" /></a>
 </p>
 
+### Latest from my Telegram channel
+<a href="https://t.me/developertpt"><img alt="Telegram channel" src="https://img.shields.io/badge/Channel-@developertpt-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+
+<!-- TELEGRAM-FEED:START -->
+| Date | Post |
+| :-- | --: |
+| `2026-12-22` | <a href="https://t.me/developertpt/1770">گیفت های استارزی موجوده برای خرید پیوی پیام بدید @informalel</a> |
+| `2026-12-20` | <a href="https://t.me/developertpt/1764">اولین خرید از شاپ هنوز محصولات کامل اضافه نشده ولی میتونید سفارش بدید @Vespershopapp</a> |
+| `2026-12-19` | <a href="https://t.me/developertpt/1761">ربات شاپمون هم داره راه میوفته</a> |
+| `2026-12-17` | <a href="https://t.me/developertpt/1754">ربات سلف اپدیت شد قابلیت های جدید با ارسال دستور سکوت تو پیوی کاربر اون شخص هر پیامی بفرسته حذف میشه برا برداشتنش هم میتونید بگید رفع سکوت…</a> |
+| `2026-12-16` | <a href="https://t.me/developertpt/1752">جوین اجباری ربات خالیه میتونید چنل و رباتتون رو تویه ربات ثبت کنید هر 24 ساعت 180 تخفیف خورده @informalel</a> |
+<!-- TELEGRAM-FEED:END -->
+
 ### GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=informalel&show_icons=true&theme=tokyonight&hide_border=true" />
