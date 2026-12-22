@@ -16,7 +16,9 @@ from pathlib import Path
 CHANNEL = "developertpt"
 LIMIT = 5
 MAX_LEN = 140
-README = Path(__file__).resolve().parent.parent / "README.md"
+ROOT = Path(__file__).resolve().parent.parent
+README = ROOT / "README.md"
+SVG = ROOT / "assets" / "telegram-feed.svg"
 START, END = "<!-- TELEGRAM-FEED:START -->", "<!-- TELEGRAM-FEED:END -->"
 SKIP_MARKERS = ("رسید تراکنش", "سفارش: #")
 
@@ -75,13 +77,76 @@ def parse(page: str) -> list[dict]:
     return unique[:LIMIT]
 
 
-def render(posts: list[dict]) -> str:
-    rows = ["| Date | Post |", "| :-- | --: |"]
-    for p in posts:
-        rows.append(
-            f"| `{p['date']}` | <a href=\"https://t.me/{p['id']}\">{p['text']}</a> |"
+def wrap(text: str, width: int = 70, max_lines: int = 2) -> list[str]:
+    words, lines, line = text.split(), [], ""
+    for word in words:
+        if len(line) + len(word) + 1 > width and line:
+            lines.append(line)
+            line = word
+        else:
+            line = f"{line} {word}".strip()
+    if line:
+        lines.append(line)
+    if len(lines) > max_lines:
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1].rstrip("…") + "…"
+    return lines
+
+
+def esc(text: str) -> str:
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def render_svg(posts: list[dict]) -> str:
+    width, pad, top = 864, 24, 92
+    font = "Vazirmatn,Tahoma,'Segoe UI',Ubuntu,Arial,sans-serif"
+    parts, y = [], top
+    for i, p in enumerate(posts):
+        lines = wrap(p["text"])
+        h = 44 + 22 * len(lines)
+        delay = 0.15 * i
+        bubble = [
+            f'<g class="b" style="animation-delay:{delay:.2f}s">',
+            f'<rect x="{pad + 54}" y="{y}" width="{width - 2 * pad - 54}" height="{h}" rx="14" fill="#182235" stroke="#24304a"/>',
+            f'<circle cx="{pad + 22}" cy="{y + h - 18}" r="16" fill="url(#g)"/>',
+            f'<path transform="translate({pad + 13} {y + h - 27}) scale(.75)" fill="#fff" d="M2 11.5 21 4l-3.2 16.2-5.6-4.6-3 2.9.4-4.4 7.6-7.2-9.6 6z"/>',
+        ]
+        ty = y + 26
+        for line in lines:
+            bubble.append(
+                f'<text x="{width - pad - 18}" y="{ty}" class="m" text-anchor="end">{esc(line)}</text>'
+            )
+            ty += 22
+        bubble.append(
+            f'<text x="{pad + 72}" y="{y + h - 12}" class="d">{p["date"]}</text></g>'
         )
-    return "\n".join(rows)
+        parts.append("".join(bubble))
+        y += h + 12
+    height = y + 10
+    head = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2aabee"/><stop offset="1" stop-color="#7c5cff"/></linearGradient><radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#2aabee" stop-opacity=".16"/><stop offset="1" stop-color="#2aabee" stop-opacity="0"/></radialGradient></defs>
+<style>.h{{font:800 19px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#e6eaf2}}.s{{font:500 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8d99b2}}.m{{font:500 14.5px {font};fill:#e6eaf2}}.d{{font:600 11.5px 'Segoe UI',Ubuntu,monospace;fill:#2aabee}}.b{{opacity:0;animation:f .6s ease forwards}}@keyframes f{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}.live{{animation:p 1.6s ease-in-out infinite}}@keyframes p{{50%{{opacity:.25}}}}</style>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="18" fill="#0f1521" stroke="#222b3f"/>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="18" fill="url(#glow)"/>
+<circle cx="{pad + 22}" cy="44" r="22" fill="url(#g)"/>
+<path transform="translate({pad + 9} 31) scale(1.1)" fill="#fff" d="M2 11.5 21 4l-3.2 16.2-5.6-4.6-3 2.9.4-4.4 7.6-7.2-9.6 6z"/>
+<text x="{pad + 58}" y="40" class="h">@{CHANNEL}</text>
+<text x="{pad + 58}" y="60" class="s">Latest posts from my Telegram channel</text>
+<circle cx="{width - pad - 52}" cy="44" r="5" fill="#3ddc84" class="live"/>
+<text x="{width - pad - 40}" y="49" class="s">Live</text>
+"""
+    return head + "\n".join(parts) + "\n</svg>\n"
+
+
+def render(posts: list[dict]) -> str:
+    SVG.write_text(render_svg(posts), encoding="utf-8")
+    links = " &middot; ".join(
+        f'<a href="https://t.me/{p["id"]}">{p["date"]}</a>' for p in posts
+    )
+    return (
+        f'<a href="https://t.me/{CHANNEL}"><img alt="Latest posts from @{CHANNEL}" src="assets/telegram-feed.svg" width="100%" /></a>\n'
+        f'<p align="center"><sub>Open a post: {links}</sub></p>'
+    )
 
 
 def main() -> int:

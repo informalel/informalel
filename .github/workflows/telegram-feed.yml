@@ -20,7 +20,7 @@ jobs:
       - run: python scripts/telegram_feed.py
       - name: Commit if changed
         run: |
-          if ! git diff --quiet README.md; then
+          if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -am "Update Telegram feed"
