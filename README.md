@@ -47,7 +47,7 @@
 
 <!-- TELEGRAM-FEED:START -->
 <a href="https://t.me/developertpt"><img alt="Latest posts from @developertpt" src="assets/telegram-feed.svg" width="100%" /></a>
-<p align="center"><sub>Open a post: <a href="https://t.me/developertpt/1794">2026-12-30</a> &middot; <a href="https://t.me/developertpt/1793">2026-12-30</a> &middot; <a href="https://t.me/developertpt/1791">2026-12-29</a> &middot; <a href="https://t.me/developertpt/1790">2026-12-29</a> &middot; <a href="https://t.me/developertpt/1787">2026-12-28</a></sub></p>
+<p align="center"><sub>Open a post: <a href="https://t.me/developertpt/1797">2027-01-02</a> &middot; <a href="https://t.me/developertpt/1794">2026-12-30</a> &middot; <a href="https://t.me/developertpt/1793">2026-12-30</a> &middot; <a href="https://t.me/developertpt/1791">2026-12-29</a> &middot; <a href="https://t.me/developertpt/1790">2026-12-29</a></sub></p>
 <!-- TELEGRAM-FEED:END -->
 
 ### GitHub stats
